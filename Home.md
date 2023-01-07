@@ -5,7 +5,7 @@
 * 客户端：[微信小程序原生框架](https://developers.weixin.qq.com/miniprogram/dev/reference/)
 
 ## 快速开始
-* 部署流程
+* [首次部署](./首次部署)
 * 微信云开发数据迁移
 * 数据备份（TODO）
 
